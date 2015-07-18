@@ -26,13 +26,10 @@ The settings listed below are the properties that may be configured within the a
 
 The relationship between **Graphic's** properties and the way they are presented in the authoring tool’s interface is governed by [properties.schema](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/properties.schema).
 
-
 **Title** (`title`): A reference title for the component. Title is distinct from the Display Title which, if present, appears above the component. If Display Title is rather long, Title provides the opportunity to use a
 shortened form in tighter spaces, such as in a menu or in the drawer.
 
-**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be
-used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the
-chain icon to toggle linking.
+**Display Title** (`displayTitle`): Optional text that will display as a title above the component. It can be used as a headline. In the authoring tool, Title and Display Title may be linked for easy input. Click the chain icon to toggle linking.
 
 **Body** (`body`): Optional text that appears above the component. It can be used in a variety of ways,
 including as an introduction to the content in the component. HTML is permitted.
@@ -46,10 +43,15 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-Further settings for this component are:
+**Graphic** (`_graphic`): The image that constitutes the component.  
 
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
+>**Alternative Text** (`alt`): This text becomes the image’s `alt` attribute. 
 
+>**large** (`large`): The large sized image for desktop devices. Click the icon to select the graphic asset.  
+
+>**small** (`small`): The small sized image for mobile devices. Click the icon to select the graphic asset.    
+
+>**attribution** (`attribution`): Optional text to be displayed as an [attribution](https://wiki.creativecommons.org/Best_practices_for_attribution). By default it is displayed below the image. Adjust positioning by modifying CSS. Text can contain HTML tags, e.g., `Copyright © 2015 by <b>Lukasz 'Severiaan' Grela</b>`  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ##Limitations
