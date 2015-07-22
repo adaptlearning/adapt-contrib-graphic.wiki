@@ -21,7 +21,7 @@
   * [Box Menu](https://github.com/adaptlearning/adapt-contrib-boxmenu)     
   * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic)    
     * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)  
-    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-graphic/Usage-and-Tips)  
+    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-graphic/wiki/Usage-and-Tips)  
   * [Graphical Multiple Choice Question](https://github.com/adaptlearning/adapt-contrib-gmcq)   
   * [Hot Graphic](https://github.com/adaptlearning/adapt-contrib-hotgraphic)  
   * [Matching](https://github.com/adaptlearning/adapt-contrib-matching)  
