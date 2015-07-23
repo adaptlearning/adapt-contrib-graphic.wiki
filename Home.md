@@ -6,7 +6,7 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/graphic01.png" alt="Graphic displayed without display title and body elements" align="right"> **Graphic** displays graphic content that has been optimized for various devices. The component swaps out images based upon the device's screen size. These device widths are specified in *less/generic.less* of the [Vanilla theme](https://github.com/adaptlearning/adapt-contrib-vanilla).
 
-Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-graphic/wiki/Usage-and-Tips)  
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-graphic/wiki/Usage-and-Tips) 
 
 ##Installation
 
