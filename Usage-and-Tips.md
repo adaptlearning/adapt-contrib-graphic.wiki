@@ -18,4 +18,4 @@ Screen readers don't "read" the pixels in your image, so don’t use the **Graph
 Here are some techniques for getting the most from **Graphic**:  
 
 + Don’t add images simply for decoration&mdash;make sure that the images add value to the course.  
-+ **Graphic** is intended to display an image. If your course or custom code requires you to leave the image  'src' blank, the component will automatically be marked as complete. This behaviour prevents other dependent plug-ins, such as [**Trickle**](https://github.com/adaptlearning/adapt-contrib-trickle), from freezing while they await a completion event that would otherwise never occur. 
++ **Graphic** is intended to display an image. If your course or custom code requires you to leave the image  'src' blank, the normal rules for component completion will still apply. The **Graphic** will be marked as complete when the full component has come into view, even if there is no image to see. This behaviour prevents other dependent plug-ins, such as [**Trickle**](https://github.com/adaptlearning/adapt-contrib-trickle), from freezing while they await a completion event that would otherwise never occur. 
