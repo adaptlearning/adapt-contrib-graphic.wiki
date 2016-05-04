@@ -11,7 +11,10 @@ Single or spanned (full width).
 If spanned, it will resize to a single width.  
 
 ###Accessibility  
-Screen readers don't "read" the pixels in your image, so don’t use the **Graphic** component to deliver textual information. Remember to include alt text for all your images.
++ Screen readers don't "read" the pixels in your image, so don’t use the **Graphic** component to deliver textual information. 
++ Remember to include an alt attribute for all your images. (The authoring tool provides this automatically.) Screen readers will read aloud alt text content, so leave the alt text empty (present but with no text value) if the image does not contribute significant course content.  
++ If the alt text is left empty, the image will *not* be included in the tab order. If the component is configured to display title or body text, these will remain keyboard accessible.  
++ If the alt text is assigned a value, but the component is not being tracked for course completion, assign the class 'no-state' to the **Graphic** component. Adapt's accessibility mode reports to the learner the 'state' of the component, whether it is complete or incomplete. It is not common practice to require interaction with (or 'completion' of) an image for course completion. Indeed, a screen reader needlessly announcing the state of an image may be distracting for the learner. Assigning the built-in class 'no-state' prevents this.   
 
 ##Tips
 
